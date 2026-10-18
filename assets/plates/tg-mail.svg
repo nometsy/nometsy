@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="30" viewBox="0 0 104 30" role="img" aria-label="tg mail">
+  <rect x=".5" y=".5" width="103" height="29" rx="8" fill="#2AABEE"/>
+  <rect x="14" y="10" width="10" height="10" rx="2.5" fill="#ffffff" fill-opacity="0.35"/>
+  <text x="32" y="20" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">tg mail</text>
+</svg>

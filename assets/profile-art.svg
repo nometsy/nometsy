@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="Terminal window where an AI agent is vibe-coding">
+  <rect x="4" y="4" width="352" height="292" rx="14" fill="#16151c"/>
+  <rect x="4.5" y="4.5" width="351" height="291" rx="13.5" fill="none" stroke="#7c6cff" stroke-opacity="0.55"/>
+  <rect x="4" y="4" width="352" height="34" rx="14" fill="#232130"/>
+  <rect x="4" y="30" width="352" height="8" fill="#232130"/>
+  <circle cx="26" cy="21" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="21" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="340" y="26" text-anchor="end" fill="#8b87a3" font-family="monospace" font-size="12">vibe.sh</text>
+  <text x="22" y="72" fill="#9ff0a5" font-family="monospace" font-size="15">$ opencode "make it work"</text>
+  <text x="22" y="102" fill="#8b87a3" font-family="monospace" font-size="13">thinking…</text>
+  <text x="22" y="128" fill="#7c6cff" font-family="monospace" font-size="13">▍ rinsing the boring parts</text>
+  <rect x="22" y="150" width="240" height="8" rx="4" fill="#232130"/>
+  <rect x="22" y="150" width="156" height="8" rx="4" fill="#7c6cff"/>
+  <text x="22" y="190" fill="#9ff0a5" font-family="monospace" font-size="15">✓ tests passed</text>
+  <text x="22" y="216" fill="#8b87a3" font-family="monospace" font-size="13">build ok • pushed • done</text>
+  <text x="22" y="252" fill="#ffffff" font-family="monospace" font-size="15">$</text>
+  <rect x="36" y="240" width="10" height="18" fill="#7c6cff"/>
+</svg>
